@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="public/wordquest-icon.png" alt="WordQuest" width="112" />
+  <p align="center">
+  <a href="https://github.com/NhatKyAnhPhan/WordQuest/releases/download/v1.0.1/wordquest.apk">
+    <img src="docs/screenshots/nuttai.svg" alt="Tải WordQuest APK cho Android" width="310">
+  </a>
+</p>
   <h1>WordQuest</h1>
   <p><strong>Chơi một ván, nhặt thêm một từ.</strong></p>
   <p>Trò chơi đoán từ tiếng Anh kết hợp sổ từ vựng, luyện dịch và ôn tập mỗi ngày.</p>
