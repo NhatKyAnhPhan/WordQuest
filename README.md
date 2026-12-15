@@ -1,6 +1,6 @@
 <div align="center">
   <p align="center">
-  <a href="https://github.com/NhatKyAnhPhan/WordQuest/releases/download/v1.2.0/WordQuest.apk">
+  <a href="https://github.com/NhatKyAnhPhan/WordQuest/releases/download/1.2.1/WordQuest.apk">
     <img src="docs/screenshots/nuttai.svg" alt="Tải WordQuest APK cho Android" width="310">
   </a>
 </p>
